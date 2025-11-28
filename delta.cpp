@@ -1,0 +1,34 @@
+#include <iostream>
+#include <cmath>
+
+class Manager
+{
+public:
+    double m_length;
+    double m_width;
+
+    Manager(double l, double w)
+    {
+        this->m_length = l;
+        this->m_width = w;
+    }
+
+    void DisplayManager()
+    {
+        std::cout << "Length: " << this->m_length << std::endl;
+        std::cout << "Width: " << this->m_width << std::endl;
+    }
+};
+
+int main()
+{
+    for (int i = 0; i < 5; ++i)
+    {
+        std::cout << i << std::endl;
+    }
+
+    Manager m(7., 3.);
+    m.DisplayManager();
+
+    return 0;
+}
