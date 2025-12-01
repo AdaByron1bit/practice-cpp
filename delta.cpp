@@ -1,5 +1,6 @@
 #include <iostream>
 #include <cmath>
+#include <memory>
 
 class Manager
 {
@@ -27,8 +28,9 @@ int main()
         std::cout << i << std::endl;
     }
 
-    Manager m(7., 3.);
-    m.DisplayManager();
+    Manager *m = new Manager(10., 6.);
+    m->DisplayManager();
+    delete m;
 
     return 0;
 }
